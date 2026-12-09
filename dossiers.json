@@ -1,5 +1,155 @@
 [
   {
+    "id": "event-2026-12-09-9be7e24a",
+    "category": "bilim",
+    "date": "2026-12-09",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "AI told the BBC how to build and detonate a bomb",
+      "en": "AI told the BBC how to build and detonate a bomb"
+    },
+    "summary": {
+      "tr": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+      "en": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI."
+    },
+    "timeline": [
+      {
+        "date": "2026-12-09 03:22",
+        "desc": "Uluslararası ajanslar doğruladı: AI told the BBC how to build and detonate a bomb"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
+    "id": "event-2026-12-09-59aaf602",
+    "category": "bilim",
+    "date": "2026-12-09",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "Why are data centres such a big deal in Scotland?",
+      "en": "Why are data centres such a big deal in Scotland?"
+    },
+    "summary": {
+      "tr": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+      "en": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners."
+    },
+    "timeline": [
+      {
+        "date": "2026-12-09 03:22",
+        "desc": "Uluslararası ajanslar doğruladı: Why are data centres such a big deal in Scotland?"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
+    "id": "event-2026-12-09-fdd6580d",
+    "category": "bilim",
+    "date": "2026-12-09",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "A resurgence for the soap that grows on trees",
+      "en": "A resurgence for the soap that grows on trees"
+    },
+    "summary": {
+      "tr": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "en": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale."
+    },
+    "timeline": [
+      {
+        "date": "2026-12-09 03:22",
+        "desc": "Uluslararası ajanslar doğruladı: A resurgence for the soap that grows on trees"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
+    "id": "event-2026-12-09-ad9821e4",
+    "category": "bilim",
+    "date": "2026-12-09",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+      "en": "E.coli levels cast doubt on River Thames super sewer's clean-up claims"
+    },
+    "summary": {
+      "tr": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+      "en": "Water pollution tests carried out along the Thames show E.coli spikes over the last year."
+    },
+    "timeline": [
+      {
+        "date": "2026-12-09 03:22",
+        "desc": "Uluslararası ajanslar doğruladı: E.coli levels cast doubt on River Thames super sewer's clean-up claims"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
+    "id": "event-2026-12-09-c86d32c7",
+    "category": "jeopolitik",
+    "date": "2026-12-09",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "en": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China"
+    },
+    "summary": {
+      "tr": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "en": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+    },
+    "timeline": [
+      {
+        "date": "2026-12-09 03:22",
+        "desc": "Uluslararası ajanslar doğruladı: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
     "id": "event-2026-12-08-f70f7f77",
     "category": "jeopolitik",
     "date": "2026-12-08",
@@ -1342,156 +1492,6 @@
     ],
     "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
     "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-02-8acff232",
-    "category": "jeopolitik",
-    "date": "2026-12-02",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "en": "Mass trial of more than 560 alleged gang members begins in El Salvador"
-    },
-    "summary": {
-      "tr": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-      "en": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-02 01:30",
-        "desc": "Uluslararası ajanslar doğruladı: Mass trial of more than 560 alleged gang members begins in El Salvador"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-02-a7c20d39",
-    "category": "jeopolitik",
-    "date": "2026-12-02",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "en": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict"
-    },
-    "summary": {
-      "tr": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "en": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-02 01:30",
-        "desc": "Uluslararası ajanslar doğruladı: UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-02-b424dc45",
-    "category": "jeopolitik",
-    "date": "2026-12-02",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "Spain's vote-winner vows to govern but not cling to power at all costs",
-      "en": "Spain's vote-winner vows to govern but not cling to power at all costs"
-    },
-    "summary": {
-      "tr": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
-      "en": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-02 01:30",
-        "desc": "Uluslararası ajanslar doğruladı: Spain's vote-winner vows to govern but not cling to power at all costs"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-02-35642ea3",
-    "category": "jeopolitik",
-    "date": "2026-12-02",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "en": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'"
-    },
-    "summary": {
-      "tr": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "en": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\"."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-02 01:30",
-        "desc": "Uluslararası ajanslar doğruladı: Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-02-4b271cf6",
-    "category": "jeopolitik",
-    "date": "2026-12-02",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "en": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
-    },
-    "summary": {
-      "tr": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "en": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-02 01:30",
-        "desc": "Uluslararası ajanslar doğruladı: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
     "theories": [
       {
         "claim": "Olayın Görünmeyen Stratejik Nedenleri",

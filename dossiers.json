@@ -1,5 +1,155 @@
 [
   {
+    "id": "event-2026-12-29-7d65865d",
+    "category": "jeopolitik",
+    "date": "2026-12-29",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "ABD'nin Küba'ya saldırısına Türkiye ve dünyadan ne tepkiler geldi?",
+      "en": "ABD'nin Küba'ya saldırısına Türkiye ve dünyadan ne tepkiler geldi?"
+    },
+    "summary": {
+      "tr": "ABD'nin Küba'ya yönelik saldırısı ise Türkiye ve dünya başkentlerinden tepki topladı. Saldırılar birçok ülkede protesto edildi",
+      "en": "ABD'nin Küba'ya yönelik saldırısı ise Türkiye ve dünya başkentlerinden tepki topladı. Saldırılar birçok ülkede protesto edildi"
+    },
+    "timeline": [
+      {
+        "date": "2026-12-29 01:33",
+        "desc": "Uluslararası ajanslar doğruladı: ABD'nin Küba'ya saldırısına Türkiye ve dünyadan ne tepkiler geldi?"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.com/turkce/articles/ck300dg748qzo?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
+    "id": "event-2026-12-29-dbbd12b0",
+    "category": "jeopolitik",
+    "date": "2026-12-29",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti",
+      "en": "Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti"
+    },
+    "summary": {
+      "tr": "Rusya Devlet Başkanı, Finlandiya Devlet Başkanı Alexander Stubb ile yaptığı telefon görüşmesinin ardından, sınır ihlalinin teknik bir hatadan kaynaklandığını iddia etti.",
+      "en": "Rusya Devlet Başkanı, Finlandiya Devlet Başkanı Alexander Stubb ile yaptığı telefon görüşmesinin ardından, sınır ihlalinin teknik bir hatadan kaynaklandığını iddia etti."
+    },
+    "timeline": [
+      {
+        "date": "2026-12-29 01:33",
+        "desc": "Uluslararası ajanslar doğruladı: Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.com/turkce/articles/ck3rrnd8z820o?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
+    "id": "event-2026-12-29-a16739d4",
+    "category": "jeopolitik",
+    "date": "2026-12-29",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "ABD'den Küba'ya saldırı: Trump 'devamı gelebilir' dedi",
+      "en": "ABD'den Küba'ya saldırı: Trump 'devamı gelebilir' dedi"
+    },
+    "summary": {
+      "tr": "ABD Başkanı Donald Trump Küba'ya \"nokta atış\" saldırı düzenlediklerini duyurdu. Başkent Havana'daki bir askeri tesis ile donanmaya ait bir tersanenin imha edildiğini açıkladı. ABD saldırısına birçok ülkeden tepki geldi.",
+      "en": "ABD Başkanı Donald Trump Küba'ya \"nokta atış\" saldırı düzenlediklerini duyurdu. Başkent Havana'daki bir askeri tesis ile donanmaya ait bir tersanenin imha edildiğini açıkladı. ABD saldırısına birçok ülkeden tepki geldi."
+    },
+    "timeline": [
+      {
+        "date": "2026-12-29 01:33",
+        "desc": "Uluslararası ajanslar doğruladı: ABD'den Küba'ya saldırı: Trump 'devamı gelebilir' dedi"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.com/turkce/articles/cr4gg75nxpyeo?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
+    "id": "event-2026-12-29-10bdbe22",
+    "category": "bilim",
+    "date": "2026-12-29",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "US storm continues to disrupt holiday travel",
+      "en": "US storm continues to disrupt holiday travel"
+    },
+    "summary": {
+      "tr": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "en": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
+    },
+    "timeline": [
+      {
+        "date": "2026-12-29 01:33",
+        "desc": "Uluslararası ajanslar doğruladı: US storm continues to disrupt holiday travel"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
+    "id": "event-2026-12-29-c16d968a",
+    "category": "jeopolitik",
+    "date": "2026-12-29",
+    "views": 1200,
+    "popularity": 89,
+    "factStatus": "verified",
+    "title": {
+      "tr": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "en": "Hasina's foiled homecoming tests India's gamble on Bangladesh"
+    },
+    "summary": {
+      "tr": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "en": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+    },
+    "timeline": [
+      {
+        "date": "2026-12-29 01:33",
+        "desc": "Uluslararası ajanslar doğruladı: Hasina's foiled homecoming tests India's gamble on Bangladesh"
+      }
+    ],
+    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
+    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
+    "theories": [
+      {
+        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
+        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
+      }
+    ]
+  },
+  {
     "id": "event-2026-12-28-86c95dcd",
     "category": "bilim",
     "date": "2026-12-28",
@@ -1342,156 +1492,6 @@
     ],
     "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
     "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-23-9a5a62b4",
-    "category": "jeopolitik",
-    "date": "2026-12-23",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "en": "Anthropic's internal AI agents could cheat safety controls, report says"
-    },
-    "summary": {
-      "tr": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "en": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-23 22:39",
-        "desc": "Uluslararası ajanslar doğruladı: Anthropic's internal AI agents could cheat safety controls, report says"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-23-8ea00efa",
-    "category": "jeopolitik",
-    "date": "2026-12-23",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "en": "Hezbollah supporters disrupt Beirut airport access as protests intensify"
-    },
-    "summary": {
-      "tr": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "en": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-23 22:39",
-        "desc": "Uluslararası ajanslar doğruladı: Hezbollah supporters disrupt Beirut airport access as protests intensify"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-23-3fbdda86",
-    "category": "jeopolitik",
-    "date": "2026-12-23",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "en": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96"
-    },
-    "summary": {
-      "tr": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "en": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-23 22:39",
-        "desc": "Uluslararası ajanslar doğruladı: Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-23-6d5d5c8e",
-    "category": "jeopolitik",
-    "date": "2026-12-23",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "en": "Severe weather sweeps across US on busiest travel day before Christmas"
-    },
-    "summary": {
-      "tr": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "en": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-23 22:39",
-        "desc": "Uluslararası ajanslar doğruladı: Severe weather sweeps across US on busiest travel day before Christmas"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
-    "theories": [
-      {
-        "claim": "Olayın Görünmeyen Stratejik Nedenleri",
-        "verdict": "Resmi incelemeler ve teyit süreçleri devam etmektedir."
-      }
-    ]
-  },
-  {
-    "id": "event-2026-12-23-c39d941c",
-    "category": "jeopolitik",
-    "date": "2026-12-23",
-    "views": 1200,
-    "popularity": 89,
-    "factStatus": "verified",
-    "title": {
-      "tr": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "en": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches"
-    },
-    "summary": {
-      "tr": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "en": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
-    },
-    "timeline": [
-      {
-        "date": "2026-12-23 22:39",
-        "desc": "Uluslararası ajanslar doğruladı: Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches"
-      }
-    ],
-    "background": "Gelişme küresel stratejik dengeler çerçevesinde uluslararası gözlemciler tarafından yakından izlenmektedir.",
-    "related": "• İlgili Haber Kaynağı: https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss\n• Uluslararası Diplomatik Açıklamalar",
     "theories": [
       {
         "claim": "Olayın Görünmeyen Stratejik Nedenleri",
